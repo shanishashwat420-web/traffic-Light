@@ -1,0 +1,63 @@
+
+ section{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+ 
+.traffic-light{
+     
+    height:320px;
+    width:100px;
+    border:2px solid black;
+    background-color: black;
+    padding:10px;
+     
+}
+.red{
+    height:100px;
+    width:100%;
+    border:2px solid black;
+    border-radius:50%;
+    background-color:red;
+    margin-bottom:5px;
+}
+
+.yellow{
+    height:100px;
+    width:100%;
+    border:2px solid black;
+    border-radius:50%;
+    background-color:yellow;
+    margin-bottom:5px;
+}
+
+.green{
+    height:100px;
+    width:100%;
+    border:2px solid black;
+    border-radius:50%;
+    background-color:green;
+}
+.base{
+    height:400px;
+    width:50px;
+    background-color:black;
+     
+}
+.foot{
+    height:20px;
+    width: 100px;
+    background-color:black;
+    
+     
+}
+
